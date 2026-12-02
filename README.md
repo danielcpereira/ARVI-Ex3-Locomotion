@@ -2,6 +2,8 @@
 
 Exercise #3 (Locomotion) for Interactive Virtual Environments 2026-27
 
+**Main scene: `Assets/Scenes/Locomotion.unity`** (not `Main`). Open it and press Play.
+
 | | |
 |---|---|
 | ![Start](Screenshots/01_Start_Moon.png) | ![Teleport arc](Screenshots/02_Teleport_Arc.png) |
